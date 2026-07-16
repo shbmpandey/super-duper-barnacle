@@ -135,7 +135,8 @@ The infrastructure is designed to support incremental horizontal scaling while k
 
 ## Infrastructure Architecture
 
-![Uploading deployment.png…]()
+<img width="6840" height="3588" alt="deployment" src="https://github.com/user-attachments/assets/c70089c9-c266-4c30-881b-daef037b0013" />
+
 
 
 ---
